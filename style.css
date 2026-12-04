@@ -1,3 +1,11 @@
+/************************************************************** FONTS ***********************************************************************/
+
+@import url('https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+
+/************************************************************** TAGS ***********************************************************************/
+
 /* CSS Reset
     clears out all the default styling */
 
@@ -37,7 +45,12 @@ a{
     text-underline-offset: 0.2rem;
 }
 a:hover{color: #ecb7b7;}
-h1, h2, h3, h4, h5, h6{margin-bottom: 1rem;} /* applies to all headers */
+
+h1, h2, h3, h4, h5, h6{
+    margin-bottom: 1rem;
+    font-family: "Amaranth", Arial, Helvetica, sans-serif;
+} /* applies to all headers */
+
 ol, ul{padding-left: 1rem;}
 
 
