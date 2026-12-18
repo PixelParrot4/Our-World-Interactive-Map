@@ -92,3 +92,8 @@ h1{font-size: 10rem;}
 
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
 }
+
+.interactive-map .big-map{
+    aspect-ratio: auto;
+    width: 100%;
+}
