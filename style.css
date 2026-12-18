@@ -78,6 +78,8 @@ ol, ul{padding-left: 1rem;}
 
 h1{font-size: 10rem;}
 
+.interactive-map h1{font-size: 5rem;}
+
 .info-text-big{
     font-size: 2rem;
 }
@@ -93,7 +95,43 @@ h1{font-size: 10rem;}
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
 }
 
-.interactive-map .big-map{
+
+/************************************************************** MAP STUFF  ***********************************************************************/
+.interactive-map .big-map img{
     aspect-ratio: auto;
     width: 100%;
+    display: block;
 }
+
+.big-map {
+    position: relative;
+    max-width: 600px;
+}
+
+.pin {
+    position: absolute;
+    transform-origin: 50% 100%;
+}
+
+
+.info {
+    background-color: #ecb7b7;
+    display: none;
+}
+
+.pin:hover .info { /* when hovering on the pin (icon), show the info box */
+    display: block;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+}
+
+
+/************************************************************** INDIVIDUAL PINS (COORDS) ***********************************************************************/
+.pin-beacon {
+    top: 30%;
+    left: 60%;
+}
+
