@@ -24,7 +24,6 @@ body{
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
 
-    padding: 1rem; /* rem - root font size - 16px by default; so it's larger on an h1 than normally */
 
 
 
@@ -88,6 +87,9 @@ h1{font-size: 10rem;}
 /************************************************************** LAYOUTS ***********************************************************************/
 
 .homepage{
+    
+    padding: 1rem;
+
     display: grid;
     gap: 1rem;
     grid-template-columns: 1fr 1fr;
@@ -97,16 +99,35 @@ h1{font-size: 10rem;}
 
 
 /************************************************************** MAP STUFF  ***********************************************************************/
-.interactive-map .big-map img{
-    aspect-ratio: auto;
-    width: 100%;
-    display: block;
+
+.interactive-map{
+    position: relative; /* somehow helps the pins stay more or less in the same place */
+
+    /*width: 100%;
+    max-width: 1920px;
+
+    aspect-ratio: 16 / 9;*/
 }
 
-.big-map {
-    position: relative;
-    max-width: 600px;
+.interactive-map .big-map{
+    
+    display: block;
+
+    width: 100%;
+    max-width: 1920px;
+
+    aspect-ratio: 16 / 9;
+
+    object-fit: contain;
 }
+
+
+
+
+
+
+
+
 
 .pin {
     position: absolute;
