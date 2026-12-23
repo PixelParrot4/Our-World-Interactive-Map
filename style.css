@@ -75,9 +75,27 @@ ol, ul{padding-left: 1rem;}
 
 /************************************************************** TYPOGRAPHY ***********************************************************************/
 
-h1{font-size: 10rem;}
+h1{font-size: 8rem;}
 
-.interactive-map h1{font-size: 5rem;}
+
+.body-interactive-map h1{
+    font-size: max(2.4rem, 4vw); /* 3rem 5vw */
+    font-weight: lighter;
+    color: #FFF8E7;
+    margin-bottom: -0.5rem;
+}
+
+.zoom-out a{
+    font-family: "Amaranth", Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color: #cd8080;
+
+    font-size: max(1.2rem, 2vw); /* 1.5rem 2.5vw */
+}
+
+.zoom-out a:hover {color: #ecb7b7;}
+
+
 
 .info-text-big{
     font-size: 2rem;
@@ -98,8 +116,6 @@ h1{font-size: 10rem;}
 }
 
 
-/************************************************************** MAP STUFF  ***********************************************************************/
-
 .body-interactive-map{
     position: relative; /* somehow helps the pins stay more or less in the same place */
 
@@ -110,9 +126,15 @@ h1{font-size: 10rem;}
     max-width: 1920px;
     min-width: 960px;
     aspect-ratio: 16 / 9;
+
+
+    background-color: #292e32;
 }
 
-.interactive-map .big-map{
+
+/************************************************************** MAP STUFF  ***********************************************************************/
+
+.body-interactive-map .big-map{
     
     display: block;
 
@@ -121,8 +143,6 @@ h1{font-size: 10rem;}
     min-width: 960px;
     aspect-ratio: 16 / 9;
     /* adding a minimum size would have been a good idea if the pins were tied to the image instead of to the viewport */
-
-    
 }
 
 
@@ -135,7 +155,7 @@ h1{font-size: 10rem;}
 
 .pin {
     position: absolute;
-    transform-origin: 50% 100%;
+    transform-origin: 50% 100%; /* makes the centre of the pin its actual centre instead of the top left corner */
 }
 
 
@@ -151,6 +171,12 @@ h1{font-size: 10rem;}
     top: 50%;
     left: 50%;
     translate: -50% -50%;
+}
+
+
+.navbar{
+    padding-left: 40px;
+    padding-top: 10px;
 }
 
 
