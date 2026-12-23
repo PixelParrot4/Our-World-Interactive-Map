@@ -159,6 +159,15 @@ h1{font-size: 8rem;}
 }
 
 
+.body-interactive-map .icon{
+
+    transform-origin: 50% 200%; /* trying to make the 'centre' of the icon its point at the bottom; so that its point stays in place despite window resizing */
+
+    width: 40px;
+    aspect-ratio: 2 / 3;
+}
+
+
 .info {
     background-color: #ecb7b7;
     display: none;
@@ -181,8 +190,11 @@ h1{font-size: 8rem;}
 
 
 /************************************************************** INDIVIDUAL PINS (COORDS) ***********************************************************************/
-.pin-beacon {
-    top: 30%;
-    left: 60%;
+
+/* NAMING SCHEME: .pin-PAGE-PLACE */
+
+.pin-beacon-grounds-beacon {
+    bottom: 60%;
+    left: 65.8%;
 }
 
