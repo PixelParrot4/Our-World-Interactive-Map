@@ -100,13 +100,16 @@ h1{font-size: 10rem;}
 
 /************************************************************** MAP STUFF  ***********************************************************************/
 
-.interactive-map{
+.body-interactive-map{
     position: relative; /* somehow helps the pins stay more or less in the same place */
 
-    /*width: 100%;
-    max-width: 1920px;
 
-    aspect-ratio: 16 / 9;*/
+    
+    /* This makes the body have the same size as the image, which means that .pin will stay in place no matter the window size. */
+    width: 100%;
+    max-width: 1920px;
+    min-width: 960px;
+    aspect-ratio: 16 / 9;
 }
 
 .interactive-map .big-map{
@@ -115,10 +118,11 @@ h1{font-size: 10rem;}
 
     width: 100%;
     max-width: 1920px;
-
+    min-width: 960px;
     aspect-ratio: 16 / 9;
+    /* adding a minimum size would have been a good idea if the pins were tied to the image instead of to the viewport */
 
-    object-fit: contain;
+    
 }
 
 
