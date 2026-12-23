@@ -15,13 +15,13 @@
     padding: 0;
 }
 
-body{
+/*body{
     /* dark mode */
     /* background-color: #12191f;
     color: #f2e8e8;*/
 
 
-    font-family: Arial, Helvetica, sans-serif;
+   /* font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
 
 
@@ -35,22 +35,7 @@ body{
     (do margin: auto in .container too)
     
     */
-}
-
-
-
-a{
-    color: #efa0a0;
-    text-underline-offset: 0.2rem;
-}
-a:hover{color: #ecb7b7;}
-
-h1, h2, h3, h4, h5, h6{
-    margin-bottom: 1rem;
-    font-family: "Amaranth", Arial, Helvetica, sans-serif;
-} /* applies to all headers */
-
-ol, ul{padding-left: 1rem;}
+/*} */
 
 
 
@@ -75,6 +60,28 @@ ol, ul{padding-left: 1rem;}
 
 /************************************************************** TYPOGRAPHY ***********************************************************************/
 
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2a292a;
+    line-height: 1.6;
+}
+
+a{
+    color: #efa0a0;
+    text-underline-offset: 0.2rem;
+}
+a:hover{color: #ecb7b7;}
+
+h1, h2, h3, h4, h5, h6{
+    margin-bottom: 1rem;
+    font-family: "Amaranth", Arial, Helvetica, sans-serif;
+} /* applies to all headers */
+
+ol, ul{padding-left: 1rem;}
+
+
+
+
 h1{font-size: 8rem;}
 
 
@@ -85,6 +92,20 @@ h1{font-size: 8rem;}
     margin-bottom: -0.5rem;
 }
 
+.body-interactive-map .info h2{
+    font-size: 2rem;
+    font-weight: lighter;
+    margin-bottom: -0.2rem;
+}
+
+.body-interactive-map .info p{
+    line-height: 1.2;
+    font-size: 0.9rem;
+    padding-right: 0.4rem;
+}
+
+
+
 .zoom-out a{
     font-family: "Amaranth", Arial, Helvetica, sans-serif;
     text-decoration: none;
@@ -94,12 +115,6 @@ h1{font-size: 8rem;}
 }
 
 .zoom-out a:hover {color: #ecb7b7;}
-
-
-
-.info-text-big{
-    font-size: 2rem;
-}
 
 
 /************************************************************** LAYOUTS ***********************************************************************/
@@ -169,17 +184,31 @@ h1{font-size: 8rem;}
 
 
 .info {
-    background-color: #ecb7b7;
+    background-color: #fff8e7d6;
+    height: 130px;
+    width: 450px;
+    border-radius: 0.3rem;
+    overflow: hidden;
+
     display: none;
 }
 
 .pin:hover .info { /* when hovering on the pin (icon), show the info box */
-    display: block;
+    display: flex;
 
     position: absolute;
     top: 50%;
     left: 50%;
     translate: -50% -50%;
+}
+
+.info img{
+    width: 230px;
+    height: auto;
+
+    
+    margin: 0.4rem;
+    padding-right: 10px;
 }
 
 
