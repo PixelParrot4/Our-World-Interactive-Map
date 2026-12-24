@@ -214,9 +214,7 @@ h1{font-size: 8rem;}
     background-color: #fff8e7d6;
     height: 130px;
     width: 450px;
-    border-radius: 0.3rem;
     box-shadow: 0 5px 12px #242424d3;
-    overflow: hidden;
     z-index: 2;
 
     /* animation: close-info 200ms ease-in both; */
@@ -259,13 +257,34 @@ h1{font-size: 8rem;}
 .curved-text-hover{display: none; z-index: 2;}
 .curved-text:hover .curved-text-hover{display: block;}*/
 
-
-/************************************************************** INDIVIDUAL PINS (COORDS) ***********************************************************************/
+/************************************************************** INDIVIDUAL PINS (mostly for coords) ***********************************************************************/
 
 /* NAMING SCHEME: .pin-PAGE-PLACE */
 
 
-.pin-southlands-beacon-grounds{bottom: 60%; left: 50%;}
+.pin-southlands-beacon-grounds{bottom: 50%; left: 37%;}
+.pin-southlands-beacon-grounds, .pin-southlands-beacon-grounds img{
+    width: max(185px, 20vw);
+    max-width: 371px;
+    height: auto;
+}
+
+.pin-southlands-sister-hills{bottom: 25%; left: 15%;}
+.pin-southlands-sister-hills, .pin-southlands-sister-hills img{
+    rotate: 13deg;
+    
+    width: max(313px, 35vw);
+    max-width: 626px;
+    height: auto;
+}
+
+.pin-southlands-southsville{bottom: 30%; left: 70%;}
+.pin-southlands-southsville, .pin-southlands-southsville img{
+    width: max(61px, 6.5vw);
+    max-width: 113px;
+    height: auto;
+}
+
 
 
 
