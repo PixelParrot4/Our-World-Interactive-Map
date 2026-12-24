@@ -251,9 +251,24 @@ h1{font-size: 8rem;}
 }
 
 
+
+
+.curved-text{opacity: 60%;}
+.curved-text:hover{opacity: 100%;}
+/*
+.curved-text-hover{display: none; z-index: 2;}
+.curved-text:hover .curved-text-hover{display: block;}*/
+
+
 /************************************************************** INDIVIDUAL PINS (COORDS) ***********************************************************************/
 
 /* NAMING SCHEME: .pin-PAGE-PLACE */
+
+
+.pin-southlands-beacon-grounds{bottom: 60%; left: 50%;}
+
+
+
 
 .pin-beacon-grounds-beacon {
     bottom: 60%;
