@@ -313,3 +313,15 @@ h1{font-size: 8rem;}
 
 .pin-beacon-grounds-abandoned-library{bottom: 68%; left: 74%;}
 
+
+
+
+
+.pin-sister-hills-vella-hill{bottom: 87%; left: 82%;}
+.pin-sister-hills-the-fort{bottom: 19%; left: 73%;}
+.pin-sister-hills-grigoriats{bottom: 50%; left: 46%;}
+
+.pin-sister-hills-skeleton-spawner{
+    bottom: 60%; left: 95%;
+}
+.pin-sister-hills-skeleton-spawner:hover .info{translate: -95% -50%;}
