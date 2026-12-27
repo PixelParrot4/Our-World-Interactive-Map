@@ -272,6 +272,7 @@ h1{font-size: 8rem;}
 /************************************************************** INDIVIDUAL PINS (mostly for coords) ***********************************************************************/
 
 /* NAMING SCHEME: .pin-PAGE-PLACE */
+/* if the name of the place starts with 'the', omit it */
 
 
 .pin-southlands-beacon-grounds{bottom: 50%; left: 37%;}
@@ -320,6 +321,7 @@ h1{font-size: 8rem;}
 .pin-sister-hills-vella-hill{bottom: 87%; left: 82%;}
 .pin-sister-hills-the-fort{bottom: 19%; left: 73%;}
 .pin-sister-hills-grigoriats{bottom: 50%; left: 46%;}
+.pin-sister-hills-chicken-cannon{bottom:35%;left: 38%;}
 
 .pin-sister-hills-skeleton-spawner{
     bottom: 60%; left: 95%;
@@ -337,3 +339,10 @@ h1{font-size: 8rem;}
 .pin-southsville-fletchers-house{bottom: 49%; left: 67%;}
 .pin-southsville-gregs-librarians{bottom: 48%; left: 57%;}
 .pin-southsville-downtown{bottom: 36%; left: 30%;}
+.pin-southsville-laras-big-house{bottom: 31%; left: 73.5%;}
+.pin-southsville-beacon{bottom: 86%; left: 55%;}
+.pin-southsville-nether-portal-island{bottom: 62%; left: 81.5%;}
+
+.pin-southsville-refuge{bottom: 64%; left: 63%;}
+.pin-southsville-allay-island{bottom: 60%; left: 55%;}
+.pin-southsville-big-one{bottom: 31%; left: 45%;}
