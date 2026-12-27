@@ -41,6 +41,8 @@
     padding: 0;
 }
 
+body{background-color: #FFF8E7;}
+
 /*body{
     /* dark mode */
     /* background-color: #12191f;
@@ -108,7 +110,14 @@ ol, ul{padding-left: 1rem;}
 
 
 
-h1{font-size: 8rem;}
+/*h1{font-size: 8rem;}*/
+
+
+.homepage h1{
+    white-space: nowrap;
+    font-size: min(8rem, 10vw);
+    margin-left: 1vw;
+}
 
 
 .body-interactive-map h1{
@@ -164,7 +173,7 @@ h1{font-size: 8rem;}
     aspect-ratio: 1381 / 3508;
 
     border: 0.6rem solid #292e32;
-    margin-left: 2rem;
+    margin-left: 1rem;
 }
 
 
